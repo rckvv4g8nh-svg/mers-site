@@ -25,3 +25,33 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
+.logo{
+  width: 200px ;
+}
+
+.gb{
+  
+}
+
+.bg{
+  background-image: url(/join.jfif );
+  background-repeat: no-repeat ;
+  background-size: cover ;
+  background-position: center ;
+}
+.ga{
+  margin-left:200px;
+  border: solid ;
+  
+ 
+}
+.wi{
+  width:  300 px;
+}
+.ee{
+   
+}
+
+.lf{
+   
+}
