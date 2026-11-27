@@ -4,8 +4,8 @@ export default function Home() {
   return (
     <div className="bg p-6">
       <header className="p-3">
-        <div className="lf  w-full space-x-4  mt-[-10] mx-370 text-gray-500">
-          <a href="" > О нас</a>
+        <div className="   space-x-4  mt-10 ml-430 text-gray-500">
+          <a href="" className="">О нас</a>  
           <a href="">Каталог</a>  
           <a href="/register">Регистрация</a>
           <a href="/login">Вход</a>
