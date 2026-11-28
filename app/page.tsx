@@ -27,7 +27,7 @@ export default function Home() {
         </div>
         <div className="flex mr-50 p-6 ">
           <div className="ga border  rounded-xl p-5  shadow-sm w-xl bg-black/80 ">
-            <a href="" className="ee ">Mercedes-Benz W124 AMG — 1993</a>
+            <a href="/car/w124" className="ee ">Mercedes-Benz W124 AMG — 1993</a>
             <h3 className="text-gray-300">Mercedes w124</h3>
             <img src="w124.png" alt="#" className="wi pt-20"/>
           </div>
