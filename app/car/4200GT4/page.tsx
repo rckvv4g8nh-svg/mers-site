@@ -13,7 +13,10 @@ export default function CarPage() {
       </header>
       <section>
         <div>
-          
+          <h1></h1>
+          <h3></h3>
+          <p></p>
+          <p></p>
         </div>
       </section>
     </div>

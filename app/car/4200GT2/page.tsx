@@ -1,0 +1,24 @@
+export default function CarPage() {
+  return (
+    <div>
+      <header className="p-3">
+        <div className="   space-x-4  mt-10 ml-430 text-gray-500">
+          <a href="" className="">О нас</a>  
+          <a href="">Каталог</a>  
+          <a href="/register">Регистрация</a>
+          <a href="/login">Вход</a>
+          <a href="/account">Профиль</a>
+        </div>
+        <img src="logo.jfif" alt="Logo"  className="logo mt-[-55] "/>
+      </header>
+      <section>
+        <div>
+          <h1 className="br ml-150  mt-20">Maserati Coupe 4200 GT — 2002</h1>
+          <h3 className="bt ml-150 ">Итальянский характер</h3>
+          <p className="hf ">Maserati Coupe 4200 GT — спортивное купе, в котором сочетаются <br /> выразительный итальянский дизайн и мощный двигатель V8. <br />Длинный капот, плавные линии кузова и узнаваемая передняя часть<br /> создают образ автомобиля, который не теряет привлекательности со временем.</p>
+          <p>Характеристики:</p>
+        </div>
+      </section>
+    </div>
+  );
+}

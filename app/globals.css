@@ -53,3 +53,13 @@ body {
 
 .lf {}
 
+.br{
+  font-size: 50px;
+}
+.bt{
+  color: rgba(128, 128, 128, 0.774);
+  font-size: 25px   ;
+}
+.hf{
+  margin-left: 600px;
+}

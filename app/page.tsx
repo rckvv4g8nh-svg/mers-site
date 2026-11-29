@@ -32,19 +32,19 @@ export default function Home() {
             <img src="w124.png" alt="#" className="wi pt-20"/>
           </div>
           <div className="ga border  rounded-xl p-5 space-y-3 shadow-sm w-xl bg-black/80">
-            <a href="" className="ee ">Maserati Coupe 4200 GT — 2002</a>
+            <a href="/car/4200GT2" className="ee ">Maserati Coupe 4200 GT — 2002</a>
             <h3 className="text-gray-300">Maserati Coupe 4200 GT</h3>
             <img src="2002.jfif" alt="#" className="wi pt-20 "/>
           </div>
           <div className="ga border  rounded-xl p-5 space-y-3 shadow-sm w-xl bg-black/80">
-            <a href="" className="ee ">Mercedes-Benz W126 AMG — 1988</a>
+            <a href="/car/w126" className="ee ">Mercedes-Benz W126 AMG — 1988</a>
             <h3 className="text-gray-300">Mercedes w126</h3>
             <img src="Mercedes-Benz W126 coupe.jfif" alt="#" className="wi"/>
           </div>
         </div>
         <div className="flex mr-50">
             <div className="ga border  rounded-xl p-5 space-y-3 shadow-sm w-xl bg-black/80">
-            <a href="" className="ee ">Maserati Coupe 4200 GT — 2003</a>
+            <a href="/car/4200GT3" className="ee ">Maserati Coupe 4200 GT — 2003</a>
             <h3 className="text-gray-300">Maserati Coupe 4200 GT</h3>
             <img src="2003.jfif" alt="#" className="wi pt-20"/>
           </div>
