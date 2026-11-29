@@ -62,4 +62,12 @@ body {
 }
 .hf{
   margin-left: 600px;
+  font-size: 25px;
+}
+
+.gg{
+  margin-left: 600px;
+  padding-top: 2px;
+  font-size: 20px;
+  
 }
