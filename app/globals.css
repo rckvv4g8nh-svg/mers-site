@@ -34,7 +34,7 @@ body {
 .bg {
   background-image: url(/join.jfif );
   background-repeat: no-repeat;
-  background-size: cover;
+  background-size:cover ;
   background-position: center;
 }
 
@@ -70,4 +70,53 @@ body {
   padding-top: 2px;
   font-size: 20px;
   
+}
+.dd{
+  font-size: 50px ;
+}
+.ll{
+  color:rgba(128, 128, 128, 0.774); 
+}
+.ff{
+  font-size: 40px ;
+}
+.vv{
+
+}
+.qq{
+
+}
+.oo{
+  background-image: url( /fon.jfif);
+   
+  background-size: cover; 
+  background-position: center 40%;
+}
+.pp{
+  background-image: url(/124.jfif );
+  background-repeat: no-repeat;
+  background-size: cover ;
+  background-position: center;
+}
+.xx{
+    background-image: url(/gt2.jfif  );
+  background-repeat: no-repeat;
+  background-size: cover ;
+  background-position: center;
+}
+.mm{
+  background-image: url(/gt3.jfif );
+  background-repeat: no-repeat;
+  background-size: cover ;
+  background-position: center;
+}
+.jj{
+  background-image: url(/126.jfif  );
+  background-repeat: no-repeat;
+  background-size: cover ;
+  background-position: center;
+}
+.cc{
+ 
+ 
 }
